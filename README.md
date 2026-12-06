@@ -18,6 +18,8 @@ See `docs/2026-08-22-cleanaircabinet-design.md` for the full electronics design
 The PCB enclosure (box + snap-on lid, sized from the KiCad file) is described in
 `docs/pcb-enclosure.md`; test-print plan in `docs/pcb-enclosure-testprints.md`.
 
+Open work: [`TODO.md`](TODO.md).
+
 ## Physical build status (2026-08-28)
 
 Printed and assembled onto a repurposed storage bin; fan runs quietly at ~30–35 %.
