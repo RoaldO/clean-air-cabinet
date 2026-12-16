@@ -20,6 +20,11 @@ The PCB enclosure (box + snap-on lid, sized from the KiCad file) is described in
 
 Open work: [`TODO.md`](TODO.md).
 
+The fan duct, grill, filter enclosure, gasket, dust cover and cutting template are on
+[Printables](https://www.printables.com/model/1959370). `cd cad && make printables` builds
+the upload package; listing text: [`docs/printables/clean-air-cabinet.md`](docs/printables/clean-air-cabinet.md).
+The PCB enclosure is not in there yet: it has not been test-printed.
+
 ## Physical build status (2026-08-28)
 
 Printed and assembled onto a repurposed storage bin; fan runs quietly at ~30–35 %.
@@ -44,3 +49,7 @@ cd firmware
 make secrets                 # sops -d secrets.enc.yaml > secrets.yaml
 make run                     # esphome run: first flash over USB, then OTA
 ```
+
+## License
+
+[CC BY-NC-SA 4.0](LICENSE).

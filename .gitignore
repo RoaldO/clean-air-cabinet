@@ -5,6 +5,7 @@ __pycache__/
 *.3mf
 /cad/*.step
 /cad/renders/
+/cad/build/
 
 # Firmware (ESPHome, firmware/)
 .esphome/
